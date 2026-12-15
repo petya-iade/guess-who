@@ -1,0 +1,450 @@
+{
+    "number_of_quizzes": 5,
+    "quizzes": [
+        {
+            "quiz_id": 1,
+            "clusters": [
+                {
+                    "cluster_id": 1,
+                    "sentence": "I found so many gorgeous vintage treasures.",
+                    "real_label": "Women",
+                    "predicted_label": "Women",
+                    "correct": true,
+                    "prediction_probabilities": {
+                        "Men": 0.3059,
+                        "Non-binary": 0.0004,
+                        "Women": 0.6937
+                    }
+                },
+                {
+                    "cluster_id": 2,
+                    "sentence": "I myself have been going to therapy fairly regularly for three years.",
+                    "real_label": "Men",
+                    "predicted_label": "Women",
+                    "correct": false,
+                    "prediction_probabilities": {
+                        "Men": 0.4321,
+                        "Non-binary": 0.0052,
+                        "Women": 0.5628
+                    }
+                },
+                {
+                    "cluster_id": 3,
+                    "sentence": "I fully accept I may have said something the wrong way.",
+                    "real_label": "Non-binary",
+                    "predicted_label": "Women",
+                    "correct": false,
+                    "prediction_probabilities": {
+                        "Men": 0.3058,
+                        "Non-binary": 0.2882,
+                        "Women": 0.4059
+                    }
+                },
+                {
+                    "cluster_id": 4,
+                    "sentence": "Fingers crossed we can just get some time to chill out together over Easter and summer one on one.",
+                    "real_label": "Non-binary",
+                    "predicted_label": "Women",
+                    "correct": false,
+                    "prediction_probabilities": {
+                        "Men": 0.1983,
+                        "Non-binary": 0.0342,
+                        "Women": 0.7675
+                    }
+                },
+                {
+                    "cluster_id": 5,
+                    "sentence": "Normal is subjective, and frankly, shouldn't matter.",
+                    "real_label": "Non-binary",
+                    "predicted_label": "Men",
+                    "correct": false,
+                    "prediction_probabilities": {
+                        "Men": 0.7339,
+                        "Non-binary": 0.0268,
+                        "Women": 0.2393
+                    }
+                },
+                {
+                    "cluster_id": 6,
+                    "sentence": "I thoroughly support freedom to choose and am very, very pro-choice.",
+                    "real_label": "Women",
+                    "predicted_label": "Women",
+                    "correct": true,
+                    "prediction_probabilities": {
+                        "Men": 0.2543,
+                        "Non-binary": 0.0664,
+                        "Women": 0.6793
+                    }
+                },
+                {
+                    "cluster_id": 7,
+                    "sentence": "I mean, sure, I started puberty earlier, but I still have a few more years left.",
+                    "real_label": "Non-binary",
+                    "predicted_label": "Women",
+                    "correct": false,
+                    "prediction_probabilities": {
+                        "Men": 0.397,
+                        "Non-binary": 0.1151,
+                        "Women": 0.4878
+                    }
+                }
+            ]
+        },
+        {
+            "quiz_id": 2,
+            "clusters": [
+                {
+                    "cluster_id": 1,
+                    "sentence": "Went through something similar as a teen.",
+                    "real_label": "Men",
+                    "predicted_label": "Men",
+                    "correct": true,
+                    "prediction_probabilities": {
+                        "Men": 0.7197,
+                        "Non-binary": 0.0474,
+                        "Women": 0.2329
+                    }
+                },
+                {
+                    "cluster_id": 2,
+                    "sentence": "Alpha-male, regardless of other aspects of public presentation.",
+                    "real_label": "Non-binary",
+                    "predicted_label": "Non-binary",
+                    "correct": true,
+                    "prediction_probabilities": {
+                        "Men": 0.1564,
+                        "Non-binary": 0.6339,
+                        "Women": 0.2098
+                    }
+                },
+                {
+                    "cluster_id": 3,
+                    "sentence": "I set out my creatine and electrolyte mix with my water bottle.",
+                    "real_label": "Women",
+                    "predicted_label": "Women",
+                    "correct": true,
+                    "prediction_probabilities": {
+                        "Men": 0.4759,
+                        "Non-binary": 0.033,
+                        "Women": 0.4911
+                    }
+                },
+                {
+                    "cluster_id": 4,
+                    "sentence": "Eventually I just learned how to do a lot of things myself.",
+                    "real_label": "Men",
+                    "predicted_label": "Women",
+                    "correct": false,
+                    "prediction_probabilities": {
+                        "Men": 0.392,
+                        "Non-binary": 0.0415,
+                        "Women": 0.5665
+                    }
+                },
+                {
+                    "cluster_id": 5,
+                    "sentence": "I guess it's convenient to people's worldview.",
+                    "real_label": "Non-binary",
+                    "predicted_label": "Men",
+                    "correct": false,
+                    "prediction_probabilities": {
+                        "Men": 0.7264,
+                        "Non-binary": 0.0949,
+                        "Women": 0.1788
+                    }
+                },
+                {
+                    "cluster_id": 6,
+                    "sentence": "Other times, could take anywhere from a few days to a few weeks.",
+                    "real_label": "Men",
+                    "predicted_label": "Men",
+                    "correct": true,
+                    "prediction_probabilities": {
+                        "Men": 0.603,
+                        "Non-binary": 0.0498,
+                        "Women": 0.3472
+                    }
+                },
+                {
+                    "cluster_id": 7,
+                    "sentence": "I'd work on building my upper body significantly so I'm big all over.",
+                    "real_label": "Men",
+                    "predicted_label": "Women",
+                    "correct": false,
+                    "prediction_probabilities": {
+                        "Men": 0.3591,
+                        "Non-binary": 0.0167,
+                        "Women": 0.6242
+                    }
+                }
+            ]
+        },
+        {
+            "quiz_id": 3,
+            "clusters": [
+                {
+                    "cluster_id": 1,
+                    "sentence": "Ahhh to be killed by the French twist, what a way to go.",
+                    "real_label": "Women",
+                    "predicted_label": "Men",
+                    "correct": false,
+                    "prediction_probabilities": {
+                        "Men": 0.7011,
+                        "Non-binary": 0.0155,
+                        "Women": 0.2835
+                    }
+                },
+                {
+                    "cluster_id": 2,
+                    "sentence": "There's a lot of remote opportunities as well so it broadens the work pool.",
+                    "real_label": "Men",
+                    "predicted_label": "Men",
+                    "correct": true,
+                    "prediction_probabilities": {
+                        "Men": 0.8069,
+                        "Non-binary": 0.0156,
+                        "Women": 0.1775
+                    }
+                },
+                {
+                    "cluster_id": 3,
+                    "sentence": "I fully accept I may have said something the wrong way.",
+                    "real_label": "Non-binary",
+                    "predicted_label": "Women",
+                    "correct": false,
+                    "prediction_probabilities": {
+                        "Men": 0.3058,
+                        "Non-binary": 0.2882,
+                        "Women": 0.4059
+                    }
+                },
+                {
+                    "cluster_id": 4,
+                    "sentence": "I'd only be fine with the occasional edible.",
+                    "real_label": "Women",
+                    "predicted_label": "Men",
+                    "correct": false,
+                    "prediction_probabilities": {
+                        "Men": 0.7052,
+                        "Non-binary": 0.0183,
+                        "Women": 0.2766
+                    }
+                },
+                {
+                    "cluster_id": 5,
+                    "sentence": "Taylor Farms probably supplies more than just taco bell.",
+                    "real_label": "Men",
+                    "predicted_label": "Men",
+                    "correct": true,
+                    "prediction_probabilities": {
+                        "Men": 0.7443,
+                        "Non-binary": 0.0031,
+                        "Women": 0.2526
+                    }
+                },
+                {
+                    "cluster_id": 6,
+                    "sentence": "Of course, there is an obsessive desire which is not love but can resemble it.",
+                    "real_label": "Men",
+                    "predicted_label": "Men",
+                    "correct": true,
+                    "prediction_probabilities": {
+                        "Men": 0.6361,
+                        "Non-binary": 0.0156,
+                        "Women": 0.3484
+                    }
+                },
+                {
+                    "cluster_id": 7,
+                    "sentence": "In my experience, everyone learns differently and I can help people in different ways.",
+                    "real_label": "Non-binary",
+                    "predicted_label": "Women",
+                    "correct": false,
+                    "prediction_probabilities": {
+                        "Men": 0.3799,
+                        "Non-binary": 0.1485,
+                        "Women": 0.4716
+                    }
+                }
+            ]
+        },
+        {
+            "quiz_id": 4,
+            "clusters": [
+                {
+                    "cluster_id": 1,
+                    "sentence": "I was about the same age when I hit rock bottom working in a restaurant.",
+                    "real_label": "Men",
+                    "predicted_label": "Men",
+                    "correct": true,
+                    "prediction_probabilities": {
+                        "Men": 0.6829,
+                        "Non-binary": 0.0008,
+                        "Women": 0.3164
+                    }
+                },
+                {
+                    "cluster_id": 2,
+                    "sentence": "We have struggles, but we take advantage of easier times to try and address the harder times.",
+                    "real_label": "Men",
+                    "predicted_label": "Women",
+                    "correct": false,
+                    "prediction_probabilities": {
+                        "Men": 0.458,
+                        "Non-binary": 0.0092,
+                        "Women": 0.5328
+                    }
+                },
+                {
+                    "cluster_id": 3,
+                    "sentence": "Probably a combo of my hormone production timing, dumb-shaped uterus, and endo.",
+                    "real_label": "Women",
+                    "predicted_label": "Women",
+                    "correct": true,
+                    "prediction_probabilities": {
+                        "Men": 0.1585,
+                        "Non-binary": 0.0157,
+                        "Women": 0.8258
+                    }
+                },
+                {
+                    "cluster_id": 4,
+                    "sentence": "I don't present in any certain way or avoid presenting in any certain way.",
+                    "real_label": "Non-binary",
+                    "predicted_label": "Women",
+                    "correct": false,
+                    "prediction_probabilities": {
+                        "Men": 0.3871,
+                        "Non-binary": 0.0863,
+                        "Women": 0.5266
+                    }
+                },
+                {
+                    "cluster_id": 5,
+                    "sentence": "Yup, I wish I resembled all of the healthy ones.",
+                    "real_label": "Men",
+                    "predicted_label": "Women",
+                    "correct": false,
+                    "prediction_probabilities": {
+                        "Men": 0.4014,
+                        "Non-binary": 0.0056,
+                        "Women": 0.593
+                    }
+                },
+                {
+                    "cluster_id": 6,
+                    "sentence": "To be fair, we never fully know ourselves.",
+                    "real_label": "Non-binary",
+                    "predicted_label": "Men",
+                    "correct": false,
+                    "prediction_probabilities": {
+                        "Men": 0.4871,
+                        "Non-binary": 0.1802,
+                        "Women": 0.3328
+                    }
+                },
+                {
+                    "cluster_id": 7,
+                    "sentence": "My hip movement hypnotized me, then my legs.",
+                    "real_label": "Women",
+                    "predicted_label": "Women",
+                    "correct": true,
+                    "prediction_probabilities": {
+                        "Men": 0.1577,
+                        "Non-binary": 0.0012,
+                        "Women": 0.8411
+                    }
+                }
+            ]
+        },
+        {
+            "quiz_id": 5,
+            "clusters": [
+                {
+                    "cluster_id": 1,
+                    "sentence": "New deadbolt lock I put on last year is already broken.",
+                    "real_label": "Women",
+                    "predicted_label": "Men",
+                    "correct": false,
+                    "prediction_probabilities": {
+                        "Men": 0.627,
+                        "Non-binary": 0.0011,
+                        "Women": 0.372
+                    }
+                },
+                {
+                    "cluster_id": 2,
+                    "sentence": "For the first year we tried I had an undiagnosed chronic appendicitis which resulted in laparoscopy.",
+                    "real_label": "Women",
+                    "predicted_label": "Women",
+                    "correct": true,
+                    "prediction_probabilities": {
+                        "Men": 0.2164,
+                        "Non-binary": 0.0082,
+                        "Women": 0.7754
+                    }
+                },
+                {
+                    "cluster_id": 3,
+                    "sentence": "Oddly, the name I picked was based on a nickname my grandad called me as a very little kid.",
+                    "real_label": "Non-binary",
+                    "predicted_label": "Women",
+                    "correct": false,
+                    "prediction_probabilities": {
+                        "Men": 0.1601,
+                        "Non-binary": 0.3688,
+                        "Women": 0.4711
+                    }
+                },
+                {
+                    "cluster_id": 4,
+                    "sentence": "Being able to save and be taken care of are pros.",
+                    "real_label": "Men",
+                    "predicted_label": "Men",
+                    "correct": true,
+                    "prediction_probabilities": {
+                        "Men": 0.6227,
+                        "Non-binary": 0.0168,
+                        "Women": 0.3605
+                    }
+                },
+                {
+                    "cluster_id": 5,
+                    "sentence": "Attraction is not a required pillar of respect or allyship.",
+                    "real_label": "Non-binary",
+                    "predicted_label": "Men",
+                    "correct": false,
+                    "prediction_probabilities": {
+                        "Men": 0.7885,
+                        "Non-binary": 0.0385,
+                        "Women": 0.1729
+                    }
+                },
+                {
+                    "cluster_id": 6,
+                    "sentence": "I basically just don't wear the same one everyday.",
+                    "real_label": "Women",
+                    "predicted_label": "Women",
+                    "correct": true,
+                    "prediction_probabilities": {
+                        "Men": 0.2539,
+                        "Non-binary": 0.0088,
+                        "Women": 0.7374
+                    }
+                },
+                {
+                    "cluster_id": 7,
+                    "sentence": "I became obsessed with working out and really watched my diet.",
+                    "real_label": "Men",
+                    "predicted_label": "Men",
+                    "correct": true,
+                    "prediction_probabilities": {
+                        "Men": 0.5223,
+                        "Non-binary": 0.0008,
+                        "Women": 0.477
+                    }
+                }
+            ]
+        }
+    ]
+}

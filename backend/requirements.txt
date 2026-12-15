@@ -1,0 +1,7 @@
+pip freeze > requirements.txt
+pandas
+numpy
+scikit-learn
+joblib
+matplotlib
+seaborn

@@ -6,8 +6,8 @@
 // WIFI
 // ========================================
 
-const char *ssid = "MyHotspot";
-const char *password = "SOKIC5fMfC";
+const char *ssid = "MEO-E55150";
+const char *password = "1dcd63cbdd";
 
 const char *serverURL =
     "http://192.168.1.162:80/common-ground/server/sensor_data.php";

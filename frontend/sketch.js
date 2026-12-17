@@ -6,6 +6,9 @@ let previousDistance = null;
 let distanceChanged = false;
 let distanceInterval = null;
 let distanceRequestInProgress = false;
+let truthPopupUntil = 0;
+const TRUTH_POPUP_DURATION = 4000; // 4 seconds
+const DISTANCE_CHANGE_THRESHOLD = 5; // 5 cm
 
 const DISTANCE_THRESHOLD = 150;
 
@@ -336,14 +339,31 @@ function getDataFromServer() {
       console.log("Sensor data:", sensorData);
 
       // Update distance
-      let newDistance = Number(sensorData.distance);
-      distanceCm = newDistance;
 
-      if (previousDistance === null) {
-        previousDistance = newDistance;
-      } else if (newDistance !== previousDistance) {
-        distanceChanged = true;
-        previousDistance = newDistance;
+      // Update distance
+      const newDistance = Number(sensorData.distance);
+
+      if (Number.isFinite(newDistance) && newDistance > 0) {
+        distanceCm = newDistance;
+
+        if (previousDistance === null) {
+          // First reading: establish baseline
+          previousDistance = newDistance;
+        } else {
+          // Check if person moved backwards
+          const movedBack =
+            newDistance - previousDistance >= DISTANCE_CHANGE_THRESHOLD;
+
+          if (movedBack && millis() >= truthPopupUntil) {
+            console.log("PERSON MOVED BACK!");
+
+            // Show popup for 4 seconds
+            truthPopupUntil = millis() + TRUTH_POPUP_DURATION;
+          }
+
+          // Always update previous reading
+          previousDistance = newDistance;
+        }
       }
 
       // Update volume
@@ -408,16 +428,20 @@ function stopDistancePolling() {
 function drawTruthPopup() {
   push();
 
+  // Dark transparent overlay
   noStroke();
   fill(0, 0, 0, 185);
   rect(0, 0, width, height);
 
+  // Popup background
   backgroundRect(width / 2 - 245, height / 2 - 95, 490, 190, 26, sunny);
 
+  // Popup text
   noStroke();
   fill(ink);
   textAlign(CENTER, CENTER);
   setDisplay(28);
+
   text("Are you afraid to\nsee the truth?", width / 2, height / 2);
 
   pop();
@@ -1961,10 +1985,6 @@ function drawDrops() {
   // Agent decides how many objects should be visible
   let wanted = volumeAgent(volume);
 
-  console.log("Current volume:", volume);
-  console.log("Objects requested:", wanted);
-  console.log("Objects currently on screen:", drops.length);
-
   // Time since the last frame
   const dt = min(deltaTime, 100) / 1000;
 
@@ -2083,7 +2103,6 @@ function drawCard(d) {
 // ============================================================
 
 function drawResultScreen() {
-  // Small heading
   fill(ink);
   noStroke();
 
@@ -2185,10 +2204,9 @@ function drawResultScreen() {
     size: 25,
   });
 
-  // Show popup when distance changes
-  if (distanceChanged) {
+  // Display truth popup when active
+  if (millis() < truthPopupUntil) {
     drawTruthPopup();
-    distanceChanged = false;
   }
 }
 

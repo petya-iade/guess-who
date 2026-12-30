@@ -1,36 +1,24 @@
-METHOD COMPARISON
-TF-IDF + linear SVM
-  CV macro F1: 0.3870
-  Test macro F1: 0.4002
-  Best parameters: {'classifier__estimator__C': 0.1}
-TF-IDF + logistic regression
-  CV macro F1: 0.4163
-  Test macro F1: 0.4443
-  Best parameters: {'classifier__C': 0.3, 'classifier__class_weight': 'balanced'}
-TF-IDF + naive Bayes
-  CV macro F1: 0.3997
-  Test macro F1: 0.4394
-  Best parameters: {'classifier__alpha': 0.5}
-Sentence embeddings + logistic regression
-  CV macro F1: 0.4559
-  Test macro F1: 0.5125
-  Best parameters: {'classifier__C': 10, 'classifier__class_weight': {'Men': 1.0, 'Women': 1.0, 'Non-binary': 2.0}}
+METHOD: Sentence embeddings + logistic regression
 
-SELECTED MODEL: Sentence embeddings + logistic regression
-Selected parameters: {'classifier__C': 10, 'classifier__class_weight': {'Men': 1.0, 'Women': 1.0, 'Non-binary': 2.0}}
-Selected CV macro F1: 0.4559
-Baseline test accuracy: 0.4877
-Baseline test macro F1: 0.2186
+Test accuracy: 0.8913
+Test balanced accuracy: 0.8796
+Test macro F1: 0.8752
 
-===== Author-independent held-out test (1632 sentences) =====
-Accuracy: 0.6195
-Macro F1: 0.5125
+CLASSIFICATION REPORT
               precision    recall  f1-score   support
 
-         Men     0.6295    0.6319    0.6307       796
-  Non-binary     0.2895    0.2750    0.2821        40
-       Women     0.6252    0.6244    0.6248       796
+         Men     0.7426    0.8145    0.7769       124
+       Women     0.8786    0.8380    0.8578       216
+  Non-binary     0.9954    0.9864    0.9909       221
 
-    accuracy                         0.6195      1632
-   macro avg     0.5147    0.5104    0.5125      1632
-weighted avg     0.6191    0.6195    0.6193      1632
+    accuracy                         0.8913       561
+   macro avg     0.8722    0.8796    0.8752       561
+weighted avg     0.8946    0.8913    0.8924       561
+
+
+CONFUSION MATRIX
+[[101  22   1]
+ [ 35 181   0]
+ [  0   3 218]]
+
+Label order: Men, Women, Non-binary

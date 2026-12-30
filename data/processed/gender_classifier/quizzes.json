@@ -1,0 +1,1032 @@
+[
+  {
+    "quiz_id": 1,
+    "sentences": [
+      {
+        "sentence_id": 1,
+        "text": "No need to make up or explain, saying no will be enough.",
+        "source_category": "Men",
+        "source_subreddit": "askmen",
+        "source_id": "ozynnun",
+        "predicted_category": "Men",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.6203,
+          "Non-binary": 0.0345,
+          "Women": 0.3453
+        }
+      },
+      {
+        "sentence_id": 2,
+        "text": "I've never not been in shape, therefore I feel fine, barring the occasional injury here or there.",
+        "source_category": "Men",
+        "source_subreddit": "askmen",
+        "source_id": "oylvs9k",
+        "predicted_category": "Men",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.7838,
+          "Non-binary": 0.0841,
+          "Women": 0.1321
+        }
+      },
+      {
+        "sentence_id": 3,
+        "text": "I honestly can’t think of anything I’d be too embarrassed to admit to a man.",
+        "source_category": "Women",
+        "source_subreddit": "askwomen",
+        "source_id": "19rjbm6qkquec",
+        "predicted_category": "Men",
+        "correct": false,
+        "probabilities": {
+          "Men": 0.8778,
+          "Non-binary": 0.0315,
+          "Women": 0.0908
+        }
+      },
+      {
+        "sentence_id": 4,
+        "text": "Not very much expected from a trans Man2Woman, perhaps.",
+        "source_category": "Non-binary",
+        "source_subreddit": "asknonbinarypeople",
+        "source_id": "mggn9y7",
+        "predicted_category": "Non-binary",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.1606,
+          "Non-binary": 0.7527,
+          "Women": 0.0867
+        }
+      },
+      {
+        "sentence_id": 5,
+        "text": "I prefer quality time over gifts so I’d say not very important.",
+        "source_category": "Women",
+        "source_subreddit": "askwomen",
+        "source_id": "oyysoqo",
+        "predicted_category": "Men",
+        "correct": false,
+        "probabilities": {
+          "Men": 0.6941,
+          "Non-binary": 0.0176,
+          "Women": 0.2883
+        }
+      },
+      {
+        "sentence_id": 6,
+        "text": "The shortest path is always going to be going back to barbacking.",
+        "source_category": "Men",
+        "source_subreddit": "askmen",
+        "source_id": "ovbweze",
+        "predicted_category": "Women",
+        "correct": false,
+        "probabilities": {
+          "Men": 0.1058,
+          "Non-binary": 0.0162,
+          "Women": 0.878
+        }
+      },
+      {
+        "sentence_id": 7,
+        "text": "I’d definitely introduce myself to other people as my child’s parent.",
+        "source_category": "Non-binary",
+        "source_subreddit": "asknonbinarypeople",
+        "source_id": "fqvc839",
+        "predicted_category": "Women",
+        "correct": false,
+        "probabilities": {
+          "Men": 0.2183,
+          "Non-binary": 0.2147,
+          "Women": 0.5671
+        }
+      }
+    ]
+  },
+  {
+    "quiz_id": 2,
+    "sentences": [
+      {
+        "sentence_id": 1,
+        "text": "Sometimes we confuse lazy with other things, anxiety, stress, pain, etc or just plain being tired.",
+        "source_category": "Women",
+        "source_subreddit": "askwomen",
+        "source_id": "oy65d6c",
+        "predicted_category": "Women",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.0636,
+          "Non-binary": 0.0388,
+          "Women": 0.8976
+        }
+      },
+      {
+        "sentence_id": 2,
+        "text": "See if ou find a common ground and proceed from there on.",
+        "source_category": "Non-binary",
+        "source_subreddit": "asknonbinarypeople",
+        "source_id": "hnprrq0",
+        "predicted_category": "Women",
+        "correct": false,
+        "probabilities": {
+          "Men": 0.2286,
+          "Non-binary": 0.0787,
+          "Women": 0.6926
+        }
+      },
+      {
+        "sentence_id": 3,
+        "text": "For the first half of my life, I regret living according to stupid social norms and boxes.",
+        "source_category": "Women",
+        "source_subreddit": "askwomen",
+        "source_id": "p3ea63z",
+        "predicted_category": "Women",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.3088,
+          "Non-binary": 0.0175,
+          "Women": 0.6738
+        }
+      },
+      {
+        "sentence_id": 4,
+        "text": "I had gone to an actual barber exclusively for probably close to 20 years.",
+        "source_category": "Men",
+        "source_subreddit": "askmen",
+        "source_id": "p1qh7l1",
+        "predicted_category": "Women",
+        "correct": false,
+        "probabilities": {
+          "Men": 0.1413,
+          "Non-binary": 0.0676,
+          "Women": 0.7911
+        }
+      },
+      {
+        "sentence_id": 5,
+        "text": "Fast forward to now, 12 years later, I’ve been diagnosed with ADHD.",
+        "source_category": "Women",
+        "source_subreddit": "askwomen",
+        "source_id": "19s1rwd1d0uo4",
+        "predicted_category": "Men",
+        "correct": false,
+        "probabilities": {
+          "Men": 0.6215,
+          "Non-binary": 0.1452,
+          "Women": 0.2333
+        }
+      },
+      {
+        "sentence_id": 6,
+        "text": "Yeah I’m flipping between maybe I’m just gender fluid or bi gender or maybe trans??",
+        "source_category": "Non-binary",
+        "source_subreddit": "asknonbinarypeople",
+        "source_id": "ol0nxio",
+        "predicted_category": "Non-binary",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.009,
+          "Non-binary": 0.9855,
+          "Women": 0.0055
+        }
+      },
+      {
+        "sentence_id": 7,
+        "text": "Some women are a hell of a lot further down the emotional intelligence road.",
+        "source_category": "Men",
+        "source_subreddit": "askmen",
+        "source_id": "ow5jucg",
+        "predicted_category": "Women",
+        "correct": false,
+        "probabilities": {
+          "Men": 0.201,
+          "Non-binary": 0.0616,
+          "Women": 0.7374
+        }
+      }
+    ]
+  },
+  {
+    "quiz_id": 3,
+    "sentences": [
+      {
+        "sentence_id": 1,
+        "text": "I moved back to my home state a few months later and started fostering as a single woman.",
+        "source_category": "Women",
+        "source_subreddit": "askwomen",
+        "source_id": "p7whnik",
+        "predicted_category": "Women",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.2012,
+          "Non-binary": 0.1035,
+          "Women": 0.6954
+        }
+      },
+      {
+        "sentence_id": 2,
+        "text": "Most days, gender doesn't even cross my mind as a thought, feeling or identity.",
+        "source_category": "Non-binary",
+        "source_subreddit": "asknonbinarypeople",
+        "source_id": "nrvl5x9",
+        "predicted_category": "Non-binary",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.0742,
+          "Non-binary": 0.9067,
+          "Women": 0.0191
+        }
+      },
+      {
+        "sentence_id": 3,
+        "text": "Least favourite, there's a societal stigma of guys being unsupervised with kids.",
+        "source_category": "Men",
+        "source_subreddit": "askmen",
+        "source_id": "p15w59q",
+        "predicted_category": "Men",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.717,
+          "Non-binary": 0.0666,
+          "Women": 0.2164
+        }
+      },
+      {
+        "sentence_id": 4,
+        "text": "Gender is weird and more complicated than people like to admit.",
+        "source_category": "Non-binary",
+        "source_subreddit": "asknonbinarypeople",
+        "source_id": "m9gg37h",
+        "predicted_category": "Non-binary",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.1701,
+          "Non-binary": 0.7087,
+          "Women": 0.1212
+        }
+      },
+      {
+        "sentence_id": 5,
+        "text": "Imagine I’m not even Canadian, and act like an expect on all things Canadian foreign policy.",
+        "source_category": "Men",
+        "source_subreddit": "askmen",
+        "source_id": "oy1o41i",
+        "predicted_category": "Men",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.4918,
+          "Non-binary": 0.0429,
+          "Women": 0.4652
+        }
+      },
+      {
+        "sentence_id": 6,
+        "text": "I’m already severely self conscious and then having to be right there front and center was awful.",
+        "source_category": "Women",
+        "source_subreddit": "askwomen",
+        "source_id": "p884nbf",
+        "predicted_category": "Men",
+        "correct": false,
+        "probabilities": {
+          "Men": 0.5084,
+          "Non-binary": 0.0624,
+          "Women": 0.4291
+        }
+      },
+      {
+        "sentence_id": 7,
+        "text": "Like wanting to be intersex almost but two different bodies, not mixed on one.",
+        "source_category": "Non-binary",
+        "source_subreddit": "asknonbinarypeople",
+        "source_id": "fz2estv",
+        "predicted_category": "Non-binary",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.0507,
+          "Non-binary": 0.8707,
+          "Women": 0.0785
+        }
+      }
+    ]
+  },
+  {
+    "quiz_id": 4,
+    "sentences": [
+      {
+        "sentence_id": 1,
+        "text": "For my 10 years anniversary, my husband and I did a photoshoot in my dress.",
+        "source_category": "Women",
+        "source_subreddit": "askwomen",
+        "source_id": "oyvoqsi",
+        "predicted_category": "Women",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.4002,
+          "Non-binary": 0.0323,
+          "Women": 0.5675
+        }
+      },
+      {
+        "sentence_id": 2,
+        "text": "I want more but I struggle to find comfortable options in my size.",
+        "source_category": "Women",
+        "source_subreddit": "askwomen",
+        "source_id": "19stqxgcheu78",
+        "predicted_category": "Men",
+        "correct": false,
+        "probabilities": {
+          "Men": 0.6143,
+          "Non-binary": 0.1114,
+          "Women": 0.2743
+        }
+      },
+      {
+        "sentence_id": 3,
+        "text": "I've taken up hobbies, DJing, and I'm back into art; I went to an art High school.",
+        "source_category": "Men",
+        "source_subreddit": "askmen",
+        "source_id": "ox7uetd",
+        "predicted_category": "Women",
+        "correct": false,
+        "probabilities": {
+          "Men": 0.2448,
+          "Non-binary": 0.0644,
+          "Women": 0.6908
+        }
+      },
+      {
+        "sentence_id": 4,
+        "text": "Consequently Ive played mixed games were I felt like a spectator and totally excluded.",
+        "source_category": "Women",
+        "source_subreddit": "askwomen",
+        "source_id": "p9ib06h",
+        "predicted_category": "Non-binary",
+        "correct": false,
+        "probabilities": {
+          "Men": 0.3439,
+          "Non-binary": 0.3533,
+          "Women": 0.3028
+        }
+      },
+      {
+        "sentence_id": 5,
+        "text": "Pero es darte tiempo y plantearte todas las opciones, y ver en cuál estás más cómodo.",
+        "source_category": "Non-binary",
+        "source_subreddit": "asknonbinarypeople",
+        "source_id": "olq36oj",
+        "predicted_category": "Women",
+        "correct": false,
+        "probabilities": {
+          "Men": 0.4102,
+          "Non-binary": 0.052,
+          "Women": 0.5378
+        }
+      },
+      {
+        "sentence_id": 6,
+        "text": "Before I came out I guess my \"identity\" mattered a lot to me.",
+        "source_category": "Non-binary",
+        "source_subreddit": "asknonbinarypeople",
+        "source_id": "fr9wylr",
+        "predicted_category": "Non-binary",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.1093,
+          "Non-binary": 0.7196,
+          "Women": 0.1712
+        }
+      },
+      {
+        "sentence_id": 7,
+        "text": "I could probably afford no ads if I stopped spending money on white monster.",
+        "source_category": "Men",
+        "source_subreddit": "askmen",
+        "source_id": "p0u6qy6",
+        "predicted_category": "Women",
+        "correct": false,
+        "probabilities": {
+          "Men": 0.249,
+          "Non-binary": 0.0315,
+          "Women": 0.7195
+        }
+      }
+    ]
+  },
+  {
+    "quiz_id": 5,
+    "sentences": [
+      {
+        "sentence_id": 1,
+        "text": "Osteoporosis, and the thought of not being able to get up independently after taking a fall.",
+        "source_category": "Women",
+        "source_subreddit": "askwomen",
+        "source_id": "oz4whtm",
+        "predicted_category": "Women",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.3905,
+          "Non-binary": 0.0818,
+          "Women": 0.5277
+        }
+      },
+      {
+        "sentence_id": 2,
+        "text": "Turning us at each other's throats and encouraging people to closet.",
+        "source_category": "Non-binary",
+        "source_subreddit": "asknonbinarypeople",
+        "source_id": "m6qtyux",
+        "predicted_category": "Men",
+        "correct": false,
+        "probabilities": {
+          "Men": 0.5772,
+          "Non-binary": 0.1172,
+          "Women": 0.3056
+        }
+      },
+      {
+        "sentence_id": 3,
+        "text": "Seems like there are more men who are honorable than women apparently.",
+        "source_category": "Men",
+        "source_subreddit": "askmen",
+        "source_id": "oxr3gq2",
+        "predicted_category": "Men",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.5889,
+          "Non-binary": 0.041,
+          "Women": 0.3701
+        }
+      },
+      {
+        "sentence_id": 4,
+        "text": "I also think my grocery bag collection will always have a space in a pantry or under a sink.",
+        "source_category": "Women",
+        "source_subreddit": "askwomen",
+        "source_id": "p3fxtaq",
+        "predicted_category": "Women",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.2922,
+          "Non-binary": 0.0073,
+          "Women": 0.7005
+        }
+      },
+      {
+        "sentence_id": 5,
+        "text": "In light of the discussions around AGAB language: what an insightful usage of AGAB language.",
+        "source_category": "Non-binary",
+        "source_subreddit": "asknonbinarypeople",
+        "source_id": "o0n2y8v",
+        "predicted_category": "Non-binary",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.201,
+          "Non-binary": 0.4549,
+          "Women": 0.3441
+        }
+      },
+      {
+        "sentence_id": 6,
+        "text": "I do however use we/us when talking about my system though, as I'm also plural.",
+        "source_category": "Non-binary",
+        "source_subreddit": "asknonbinarypeople",
+        "source_id": "obg7f1t",
+        "predicted_category": "Non-binary",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.2745,
+          "Non-binary": 0.5358,
+          "Women": 0.1897
+        }
+      },
+      {
+        "sentence_id": 7,
+        "text": "Have hobbies, passions, confidence, humor, and learn how to hold a conversation.",
+        "source_category": "Men",
+        "source_subreddit": "askmen",
+        "source_id": "p11m9og",
+        "predicted_category": "Men",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.774,
+          "Non-binary": 0.026,
+          "Women": 0.1999
+        }
+      }
+    ]
+  },
+  {
+    "quiz_id": 6,
+    "sentences": [
+      {
+        "sentence_id": 1,
+        "text": "I also think I struggle to view my own gender outside of how I actually look and present.",
+        "source_category": "Non-binary",
+        "source_subreddit": "asknonbinarypeople",
+        "source_id": "ol0jq7d",
+        "predicted_category": "Non-binary",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.0376,
+          "Non-binary": 0.931,
+          "Women": 0.0314
+        }
+      },
+      {
+        "sentence_id": 2,
+        "text": "Another ex whose main interests were football, wrestling, golf, and comics.",
+        "source_category": "Women",
+        "source_subreddit": "askwomen",
+        "source_id": "p4suxln",
+        "predicted_category": "Men",
+        "correct": false,
+        "probabilities": {
+          "Men": 0.6982,
+          "Non-binary": 0.0601,
+          "Women": 0.2417
+        }
+      },
+      {
+        "sentence_id": 3,
+        "text": "The amount of people on here with either no empathy or just being shitty people is crazy.",
+        "source_category": "Women",
+        "source_subreddit": "askwomen",
+        "source_id": "19ss9ededi39h",
+        "predicted_category": "Women",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.186,
+          "Non-binary": 0.0194,
+          "Women": 0.7947
+        }
+      },
+      {
+        "sentence_id": 4,
+        "text": "I don't view women as an opposite gender, just a different one.",
+        "source_category": "Non-binary",
+        "source_subreddit": "asknonbinarypeople",
+        "source_id": "mhlob4e",
+        "predicted_category": "Non-binary",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.0909,
+          "Non-binary": 0.7714,
+          "Women": 0.1377
+        }
+      },
+      {
+        "sentence_id": 5,
+        "text": "All my friends were on at least 1 sport, but we weren’t the cheerleaders/football players.",
+        "source_category": "Women",
+        "source_subreddit": "askwomen",
+        "source_id": "p4fdh7m",
+        "predicted_category": "Men",
+        "correct": false,
+        "probabilities": {
+          "Men": 0.8369,
+          "Non-binary": 0.0915,
+          "Women": 0.0716
+        }
+      },
+      {
+        "sentence_id": 6,
+        "text": "Individuals are likely to seek the substance to relieve symptoms.",
+        "source_category": "Men",
+        "source_subreddit": "askmen",
+        "source_id": "oy2ndlw",
+        "predicted_category": "Men",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.7303,
+          "Non-binary": 0.1182,
+          "Women": 0.1514
+        }
+      },
+      {
+        "sentence_id": 7,
+        "text": "I send flowers to my wife, mom, and other family members pretty frequently.",
+        "source_category": "Men",
+        "source_subreddit": "askmen",
+        "source_id": "p0vf7mn",
+        "predicted_category": "Men",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.4904,
+          "Non-binary": 0.064,
+          "Women": 0.4456
+        }
+      }
+    ]
+  },
+  {
+    "quiz_id": 7,
+    "sentences": [
+      {
+        "sentence_id": 1,
+        "text": "I would love to find another family doctor but waitlists are 5+ YEARS here!",
+        "source_category": "Women",
+        "source_subreddit": "askwomen",
+        "source_id": "p54pd40",
+        "predicted_category": "Women",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.0585,
+          "Non-binary": 0.0643,
+          "Women": 0.8772
+        }
+      },
+      {
+        "sentence_id": 2,
+        "text": "I try to go for uncommon flowery scents, but my current one is rose & vanilla.",
+        "source_category": "Non-binary",
+        "source_subreddit": "asknonbinarypeople",
+        "source_id": "njcq5hh",
+        "predicted_category": "Women",
+        "correct": false,
+        "probabilities": {
+          "Men": 0.2654,
+          "Non-binary": 0.3453,
+          "Women": 0.3893
+        }
+      },
+      {
+        "sentence_id": 3,
+        "text": "Going back to when I was 12 to ride bikes and get into trouble with friends again.",
+        "source_category": "Men",
+        "source_subreddit": "askmen",
+        "source_id": "oxrxxne",
+        "predicted_category": "Men",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.6899,
+          "Non-binary": 0.0336,
+          "Women": 0.2765
+        }
+      },
+      {
+        "sentence_id": 4,
+        "text": "I wear sweats to bed probably 9 months out of the year.",
+        "source_category": "Women",
+        "source_subreddit": "askwomen",
+        "source_id": "19tmj71hkmlok",
+        "predicted_category": "Women",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.225,
+          "Non-binary": 0.0554,
+          "Women": 0.7197
+        }
+      },
+      {
+        "sentence_id": 5,
+        "text": "Yo por ejemplo me di cuenta que lo que quería solo era quitarme el pecho.",
+        "source_category": "Non-binary",
+        "source_subreddit": "asknonbinarypeople",
+        "source_id": "olq36oj",
+        "predicted_category": "Women",
+        "correct": false,
+        "probabilities": {
+          "Men": 0.2322,
+          "Non-binary": 0.0795,
+          "Women": 0.6883
+        }
+      },
+      {
+        "sentence_id": 6,
+        "text": "Depends on what’s happening in life and aches and pains.",
+        "source_category": "Men",
+        "source_subreddit": "askmen",
+        "source_id": "p1ttg13",
+        "predicted_category": "Men",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.781,
+          "Non-binary": 0.0204,
+          "Women": 0.1986
+        }
+      },
+      {
+        "sentence_id": 7,
+        "text": "Emotions are evolution's way of trying to make me a safe caveman because the V.",
+        "source_category": "Men",
+        "source_subreddit": "askmen",
+        "source_id": "oxd84r4",
+        "predicted_category": "Men",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.5631,
+          "Non-binary": 0.2608,
+          "Women": 0.1761
+        }
+      }
+    ]
+  },
+  {
+    "quiz_id": 8,
+    "sentences": [
+      {
+        "sentence_id": 1,
+        "text": "Wanna make out?” Girl 1 replies: “Sure!” And there we were.",
+        "source_category": "Men",
+        "source_subreddit": "askmen",
+        "source_id": "ozlwlqh",
+        "predicted_category": "Men",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.5666,
+          "Non-binary": 0.0992,
+          "Women": 0.3341
+        }
+      },
+      {
+        "sentence_id": 2,
+        "text": "I wrote poems POV as a guy and even did roleplay of male anime characters.",
+        "source_category": "Non-binary",
+        "source_subreddit": "asknonbinarypeople",
+        "source_id": "nhimhzf",
+        "predicted_category": "Men",
+        "correct": false,
+        "probabilities": {
+          "Men": 0.6257,
+          "Non-binary": 0.3054,
+          "Women": 0.0689
+        }
+      },
+      {
+        "sentence_id": 3,
+        "text": "I noticed a bigger difference from not living with my parents than I did from coming out.",
+        "source_category": "Non-binary",
+        "source_subreddit": "asknonbinarypeople",
+        "source_id": "mw6m82k",
+        "predicted_category": "Women",
+        "correct": false,
+        "probabilities": {
+          "Men": 0.1217,
+          "Non-binary": 0.0255,
+          "Women": 0.8529
+        }
+      },
+      {
+        "sentence_id": 4,
+        "text": "I'm from India and I moved to the US 6 years ago and honestly, I just feel ripped off!",
+        "source_category": "Women",
+        "source_subreddit": "askwomen",
+        "source_id": "p0o9c9w",
+        "predicted_category": "Women",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.0519,
+          "Non-binary": 0.0466,
+          "Women": 0.9015
+        }
+      },
+      {
+        "sentence_id": 5,
+        "text": "My mental health was really bad over winter but has gotten better over summer.",
+        "source_category": "Men",
+        "source_subreddit": "askmen",
+        "source_id": "ovjeadu",
+        "predicted_category": "Men",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.5775,
+          "Non-binary": 0.1931,
+          "Women": 0.2294
+        }
+      },
+      {
+        "sentence_id": 6,
+        "text": "We were both just equally into each other and excited to hear from each other.",
+        "source_category": "Men",
+        "source_subreddit": "askmen",
+        "source_id": "p1e6h3k",
+        "predicted_category": "Men",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.5794,
+          "Non-binary": 0.1395,
+          "Women": 0.2811
+        }
+      },
+      {
+        "sentence_id": 7,
+        "text": "Oh man my cholesterol was so high with my last test now I wonder if menopause is related.",
+        "source_category": "Women",
+        "source_subreddit": "askwomen",
+        "source_id": "pchv4t7",
+        "predicted_category": "Women",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.2323,
+          "Non-binary": 0.1088,
+          "Women": 0.6589
+        }
+      }
+    ]
+  },
+  {
+    "quiz_id": 9,
+    "sentences": [
+      {
+        "sentence_id": 1,
+        "text": "A will then be more likely to subsequently reject B, despite B engaging in good faith behaviours.",
+        "source_category": "Men",
+        "source_subreddit": "askmen",
+        "source_id": "oz0gyd7",
+        "predicted_category": "Women",
+        "correct": false,
+        "probabilities": {
+          "Men": 0.3338,
+          "Non-binary": 0.0917,
+          "Women": 0.5745
+        }
+      },
+      {
+        "sentence_id": 2,
+        "text": "As a man I’ve rarely had anyone spend money on me or get me gifts.",
+        "source_category": "Men",
+        "source_subreddit": "askmen",
+        "source_id": "ox5gxw5",
+        "predicted_category": "Men",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.7655,
+          "Non-binary": 0.0052,
+          "Women": 0.2293
+        }
+      },
+      {
+        "sentence_id": 3,
+        "text": "I no longer have to think about what kind of political message my style sends.",
+        "source_category": "Non-binary",
+        "source_subreddit": "asknonbinarypeople",
+        "source_id": "njz8wem",
+        "predicted_category": "Women",
+        "correct": false,
+        "probabilities": {
+          "Men": 0.2239,
+          "Non-binary": 0.2397,
+          "Women": 0.5364
+        }
+      },
+      {
+        "sentence_id": 4,
+        "text": "Continue to explore yourself, and don't worry about categorizing yourself.",
+        "source_category": "Non-binary",
+        "source_subreddit": "asknonbinarypeople",
+        "source_id": "nto9yyh",
+        "predicted_category": "Non-binary",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.0958,
+          "Non-binary": 0.5183,
+          "Women": 0.3859
+        }
+      },
+      {
+        "sentence_id": 5,
+        "text": "Was way more active in my community and more willing to be outside my zone for others.",
+        "source_category": "Women",
+        "source_subreddit": "askwomen",
+        "source_id": "p7fj63t",
+        "predicted_category": "Women",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.2803,
+          "Non-binary": 0.1335,
+          "Women": 0.5861
+        }
+      },
+      {
+        "sentence_id": 6,
+        "text": "Another pretty obvious choice, albeit aimed more at younger kiddos, would be Minecraft.",
+        "source_category": "Non-binary",
+        "source_subreddit": "asknonbinarypeople",
+        "source_id": "m3ptx3q",
+        "predicted_category": "Women",
+        "correct": false,
+        "probabilities": {
+          "Men": 0.3193,
+          "Non-binary": 0.1334,
+          "Women": 0.5473
+        }
+      },
+      {
+        "sentence_id": 7,
+        "text": "In most recent memory, 6 slices of a medium (12 inch) two topping pizza.",
+        "source_category": "Women",
+        "source_subreddit": "askwomen",
+        "source_id": "paye5tj",
+        "predicted_category": "Men",
+        "correct": false,
+        "probabilities": {
+          "Men": 0.6479,
+          "Non-binary": 0.0071,
+          "Women": 0.3449
+        }
+      }
+    ]
+  },
+  {
+    "quiz_id": 10,
+    "sentences": [
+      {
+        "sentence_id": 1,
+        "text": "I've been in a relationship with my SO for over a quarter of a century now.",
+        "source_category": "Men",
+        "source_subreddit": "askmen",
+        "source_id": "ox6gk2k",
+        "predicted_category": "Women",
+        "correct": false,
+        "probabilities": {
+          "Men": 0.299,
+          "Non-binary": 0.1088,
+          "Women": 0.5922
+        }
+      },
+      {
+        "sentence_id": 2,
+        "text": "I would not have married a person whose family I did not want to be a part of.",
+        "source_category": "Women",
+        "source_subreddit": "askwomen",
+        "source_id": "p6eqk19",
+        "predicted_category": "Women",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.2831,
+          "Non-binary": 0.0495,
+          "Women": 0.6673
+        }
+      },
+      {
+        "sentence_id": 3,
+        "text": "Blessed enough to experience both, I can learn to appreciate what's better for my soul.",
+        "source_category": "Women",
+        "source_subreddit": "askwomen",
+        "source_id": "paec5y8",
+        "predicted_category": "Men",
+        "correct": false,
+        "probabilities": {
+          "Men": 0.6571,
+          "Non-binary": 0.1144,
+          "Women": 0.2284
+        }
+      },
+      {
+        "sentence_id": 4,
+        "text": "I am so done with lesbians being written as assholes who hate all men.",
+        "source_category": "Non-binary",
+        "source_subreddit": "asknonbinarypeople",
+        "source_id": "mgvrrdc",
+        "predicted_category": "Women",
+        "correct": false,
+        "probabilities": {
+          "Men": 0.1609,
+          "Non-binary": 0.3281,
+          "Women": 0.511
+        }
+      },
+      {
+        "sentence_id": 5,
+        "text": "Personally for example I identify as female, but not as a woman.",
+        "source_category": "Non-binary",
+        "source_subreddit": "asknonbinarypeople",
+        "source_id": "ni2mimm",
+        "predicted_category": "Non-binary",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.0382,
+          "Non-binary": 0.955,
+          "Women": 0.0068
+        }
+      },
+      {
+        "sentence_id": 6,
+        "text": "Right now as a father and husband I find joy in my family.",
+        "source_category": "Men",
+        "source_subreddit": "askmen",
+        "source_id": "owxy0n1",
+        "predicted_category": "Men",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.9018,
+          "Non-binary": 0.0232,
+          "Women": 0.075
+        }
+      },
+      {
+        "sentence_id": 7,
+        "text": "I mean yea I literally grew up in a warzone in the 90s (Bosnia).",
+        "source_category": "Men",
+        "source_subreddit": "askmen",
+        "source_id": "p0n2nyd",
+        "predicted_category": "Men",
+        "correct": true,
+        "probabilities": {
+          "Men": 0.6605,
+          "Non-binary": 0.0351,
+          "Women": 0.3045
+        }
+      }
+    ]
+  }
+]

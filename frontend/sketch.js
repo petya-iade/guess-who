@@ -273,8 +273,8 @@ function drawHand(tipX, tipY) {
 // ============================================================
 
 function preload() {
-  predictions = loadJSON(
-    "../data/processed/predictions.json",
+  quizzes = loadJSON(
+    "../data/processed/gender_classifier/quizzes.json",
     function () {
       console.log("Predictions loaded successfully");
     },
@@ -295,17 +295,20 @@ function preload() {
 async function setup() {
   createCanvas(640, 910);
 
-  if (
-    !predictions ||
-    !Array.isArray(predictions.quizzes) ||
-    predictions.quizzes.length === 0
-  ) {
-    console.error("No generated quizzes found in predictions.json.");
+  console.log("Quizzes variable:", quizzes);
+  console.log("Is array:", Array.isArray(quizzes));
+
+  if (!quizzes || Object.keys(quizzes).length === 0) {
+    console.error("No generated quizzes were loaded.");
     return;
   }
 
-  availableQuizzes = predictions.quizzes;
-  loadQuiz(randomQuizIndex());
+  availableQuizzes = Array.isArray(quizzes) ? quizzes : Object.values(quizzes);
+
+  console.log("Available quizzes:", availableQuizzes.length);
+
+  quizIndex = 0;
+  loadQuiz(0);
 
   try {
     faceMesh = await ml5.faceMesh(faceOptions);
@@ -464,41 +467,49 @@ function loadQuiz(index) {
   cardTransition = "";
   cardTransitionStart = 0;
 
-  if (!availableQuizzes || availableQuizzes.length === 0) {
+  if (!Array.isArray(availableQuizzes) || availableQuizzes.length === 0) {
     console.error("No quizzes available.");
     return;
   }
 
-  quizIndex = floor(random(availableQuizzes.length));
+  // Use the index passed into this function.
+  quizIndex = Number.isInteger(index)
+    ? Math.max(0, Math.min(index, availableQuizzes.length - 1))
+    : 0;
 
-  let clusters = availableQuizzes[quizIndex].clusters;
+  const quiz = availableQuizzes[quizIndex];
 
-  if (!Array.isArray(clusters) || clusters.length === 0) {
-    console.error("The selected quiz contains no questions.");
+  // Your JSON uses "sentences", not "clusters".
+  if (!quiz || !Array.isArray(quiz.sentences)) {
+    console.error("Invalid quiz structure:", quiz);
     return;
   }
 
-  quizQuestions = clusters
-    .filter(function (c) {
-      return c && c.sentence && c.real_label && c.predicted_label;
+  quizQuestions = quiz.sentences
+    .filter(function (item) {
+      return (
+        item &&
+        typeof item.text === "string" &&
+        typeof item.source_category === "string" &&
+        typeof item.predicted_category === "string"
+      );
     })
-    .map(function (c) {
+    .map(function (item) {
       return [
-        c.sentence,
-        c.real_label.trim().toLowerCase(),
-        c.predicted_label.trim().toLowerCase(),
+        item.text,
+        item.source_category.trim().toLowerCase(),
+        item.predicted_category.trim().toLowerCase(),
       ];
     });
 
   if (quizQuestions.length === 0) {
-    console.error("No valid questions found.");
+    console.error("No valid questions found in quiz:", quiz);
     return;
   }
 
   currentWord = 0;
   biasedAnswers = 0;
   unbiasedAnswers = 0;
-
   filterType = "";
 
   progressAnim = 0;
@@ -507,7 +518,8 @@ function loadQuiz(index) {
 
   showSentence(quizQuestions[0][0]);
 
-  console.log("Loaded quiz:", quizIndex + 1, quizQuestions);
+  console.log("Loaded quiz:", quizIndex + 1);
+  console.log("Questions:", quizQuestions);
 }
 
 // ============================================================
@@ -1970,7 +1982,7 @@ function drawjokerEffect() {
 // ============================================================
 
 function volumeAgent(volume) {
-  if (volume < 300) {
+  if (volume < 200) {
     return 0;
   } else if (volume < 700) {
     return 6;
@@ -2009,7 +2021,7 @@ function drawDrops() {
     drops.push({
       x: random(75, 565),
       y: startY,
-      speed: random(300, 500),
+      speed: random(150, 600),
       angle: angle,
       phase: random(TWO_PI),
       suit: random(["\u2660", "\u2665", "\u2666", "\u2663"]),
@@ -2050,11 +2062,6 @@ function drawDrops() {
     } else if (filterType !== "batman" && drops[i].y >= 620) {
       drops.splice(i, 1);
     }
-  }
-
-  // Remove extra objects when the environment becomes quieter
-  while (drops.length > wanted) {
-    drops.pop();
   }
 }
 
